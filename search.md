@@ -1,0 +1,1 @@
+![Search class for employee, by enter the employee id and get all information for the employee and give ability to generate slip.](https://github.com/renadal/Database-of-salaries/blob/main/log_in/search.png)
