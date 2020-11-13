@@ -1,0 +1,1 @@
+![Update salary amount for the employee by enter the new salary.](https://github.com/renadal/Database-of-salaries/blob/main/upd.png)
