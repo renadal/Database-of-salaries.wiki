@@ -1,0 +1,1 @@
+![Add employee by enter all data for the employee personal data and the department belong to it with the salary.](https://github.com/renadal/Database-of-salaries/blob/main/ss/add%20emp.png)
