@@ -1,0 +1,1 @@
+![Home class that has the main functions of our system add employee, search for employee , update salary for employee and check the salary of employee.](https://github.com/renadal/Database-of-salaries/blob/main/ss/home.png)
